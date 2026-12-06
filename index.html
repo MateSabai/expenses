@@ -758,7 +758,7 @@ var EXPENSES_API = 'https://script.google.com/macros/s/AKfycbxGKUUj0UKTkLPy3PWt6
       '<div class="fld" id="wpickf"><label for="wpick">Your name</label><select id="wpick">' + opt('', 'Choose your name', onList ? w.name : other ? '-' : '') +
         names.map(function (n) { return opt(n, n, w.name); }).join('') + opt('-', 'My name is not on the list', other ? '-' : '') + '</select></div>' +
       '<div class="fld' + (other ? '' : ' hidden') + '" id="wotherf"><label for="wname">Your first name and surname</label><input type="text" id="wname" autocomplete="name" autocapitalize="words" value="' + esc(other ? w.name : '') + '">' +
-        '<p class="reading">Ask the Mate to add you to the list.</p></div>' :
+        '<p class="reading">Your name joins the list when you send.</p></div>' :
       '<div class="fld" id="wotherf"><label for="wname">Your first name and surname</label><input type="text" id="wname" autocomplete="name" autocapitalize="words" value="' + esc(w.name) + '">' +
         '<p class="reading">The same every time, so your expenses stay together.</p></div>';
     paint(head(WHO ? 'Who is sending?' : 'Crew expenses', WHO ? '' : 'Send an expense to the Captain with the receipt.') + '<div class="wrap">' +
